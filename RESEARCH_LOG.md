@@ -2,7 +2,7 @@
 
 Market and model data only. Option prices in the research runner are Black-Scholes values from the VIX close on S&P 500 history, not historical option quotes or any account's fills. Exits are checked at daily closes. Resampled outcomes are not new observations. Nothing here is a forecast, a measured live edge or advice, and no result changes a trading rule by itself.
 
-Records stored: 56; unique research runs: 26; paper-lab records: 55. Latest record session: 2026-11-27.
+Records stored: 57; unique research runs: 26; paper-lab records: 56. Latest record session: 2026-11-30.
 
 ## Latest research run (holdout split)
 
@@ -31,7 +31,7 @@ Tail stress (TAIL_STRESS_SYNTHETIC: IV x1.6, overnight gap -7.0%): call_every_se
 
 ## Volatility context
 
-VIX 23.81, 20-day realized 32.47, VIX/RV20 0.73, VRP -8.66 vol points, VIX percentile (252d) 88.1, term 3m/1m 1.000, v0 regime neutral (unvalidated).
+VIX 23.81, 20-day realized 32.47, VIX/RV20 0.73, VRP -8.66 vol points, VIX percentile (252d) 88.1, term 3m/1m 0.950, v0 regime stress (unvalidated).
 
 ## Paper lab ($10,000 paper account, cost scenarios; modeled options)
 
@@ -77,4 +77,4 @@ VIX 23.81, 20-day realized 32.47, VIX/RV20 0.73, VRP -8.66 vol points, VIX perce
 | 2026-11-24 | -6.4% | 28.5% | -7.5% | 43.1% | 26.62 | -5.34 |
 | 2026-11-25 | -6.4% | 28.5% | -7.5% | 43.1% | 26.36 | -5.43 |
 | 2026-11-27 | -6.4% | 28.5% | -7.5% | 43.1% | 26.80 | -4.91 |
-| 2026-11-27 | -6.4% | 28.4% | -7.4% | 43.1% | 23.81 | -8.66 |
+| 2026-11-30 | -6.4% | 28.4% | -7.4% | 43.1% | 23.81 | -8.66 |
