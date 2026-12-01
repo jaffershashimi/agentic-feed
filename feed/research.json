@@ -1,5 +1,5 @@
 {
- "artifactHash": "700a05f0a932d7b811e7fc271ac53201ec694d319b98a920c356f33a9d3670e6",
+ "artifactHash": "db2738a70243fb56fe48ca7c0784ddcea484b26f1a8bfc9c46aa6044e27f46f5",
  "attemptedModelCount": 5,
  "attemptedStrategyHashes": [
   "0896efd7c3a01a56da8d0af3896726c1b0395797c700e5d1ed84b5e8961ea7fd",
@@ -8,8 +8,8 @@
   "7536a8ade191fd0a90b5c816b96ac15dcae548bfe3d2a770631e0bada13b17a9",
   "c571fcbf5fe4dcb7ee199091c1a78b8398ac2b5fd2dd4f70f4bbe1ffa4f27f22"
  ],
- "availableAt": "2026-11-27",
- "codeCommit": "3a422f2f63d19e45b46e0b3f4e1b33520aa84d13",
+ "availableAt": "2026-11-30",
+ "codeCommit": "b60d919b82bd1eac9eb63833f02e909d0108c768",
  "codeHash": "40906281f931b08601a696a8e1c18d6bb6c625066d2c6905712115de80cfb0d3",
  "costModel": {
   "fees_pct_of_debit": 0.01,
@@ -19,7 +19,7 @@
  "coverage": {
   "call_above_sma200": {
    "purged_cross_split": 10,
-   "unresolved_end_of_history": 2
+   "unresolved_end_of_history": 1
   },
   "call_every_session": {
    "purged_cross_split": 10,
@@ -38,9 +38,9 @@
    "unresolved_end_of_history": 6
   }
  },
- "createdAt": "2026-11-28T19:04:11+00:00",
+ "createdAt": "2026-12-01T06:07:55+00:00",
  "dataClass": "HISTORICAL_UNDERLYING_MODELED_OPTIONS",
- "datasetHash": "9659b57cb6f55e752be18d9d60cee5bce80683021de2fa52c6a828684bf79211",
+ "datasetHash": "e9966c1e9ed18c819fc4798eefefd3ffa88821322adde4ba973c36372c547002",
  "datasetLicenseRef": "Cboe public index history CSVs (SPX, VIX); terms pending P0-3 verification (docs/DATA_SOURCES.md)",
  "experimentId": "desk-structure-historical-v1",
  "firstDate": "1990-01-02",
@@ -58,23 +58,23 @@
    "holdout": {
     "ci_excludes_zero": true,
     "exits": {
-     "stop": 818,
+     "stop": 819,
      "target": 296,
      "time": 67
     },
     "max_drawdown_at_10pct_allocation": 0.6903,
     "mean_ci95": [
-     -0.09005,
-     -0.03853
+     -0.09542,
+     -0.03921
     ],
-    "mean_net": -0.06407,
-    "n": 1181,
+    "mean_net": -0.06424,
+    "n": 1182,
     "non_overlapping_trades": 260,
     "p01": -0.4118,
     "p05": -0.3482,
     "payoff_ratio": 1.575,
-    "resampled_outcomes": 82670,
-    "win_rate": 0.2845,
+    "resampled_outcomes": 82740,
+    "win_rate": 0.2843,
     "worst": -0.4799
    },
    "train": {
@@ -86,8 +86,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9952,
     "mean_ci95": [
-     -0.06667,
-     -0.02726
+     -0.06562,
+     -0.0259
     ],
     "mean_net": -0.04651,
     "n": 4486,
@@ -108,8 +108,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.6447,
     "mean_ci95": [
-     -0.06224,
-     0.00223
+     -0.05962,
+     0.00535
     ],
     "mean_net": -0.03036,
     "n": 1248,
@@ -126,23 +126,23 @@
    "holdout": {
     "ci_excludes_zero": true,
     "exits": {
-     "stop": 1014,
+     "stop": 1015,
      "target": 391,
      "time": 68
     },
     "max_drawdown_at_10pct_allocation": 0.8156,
     "mean_ci95": [
-     -0.08621,
-     -0.0342
+     -0.08669,
+     -0.03432
     ],
-    "mean_net": -0.05894,
-    "n": 1473,
+    "mean_net": -0.05908,
+    "n": 1474,
     "non_overlapping_trades": 334,
     "p01": -0.4418,
     "p05": -0.3624,
-    "payoff_ratio": 1.593,
-    "resampled_outcomes": 82488,
-    "win_rate": 0.2933,
+    "payoff_ratio": 1.592,
+    "resampled_outcomes": 82544,
+    "win_rate": 0.2931,
     "worst": -0.5491
    },
    "train": {
@@ -212,22 +212,22 @@
     "ci_excludes_zero": true,
     "exits": {
      "stop": 1074,
-     "target": 399,
+     "target": 400,
      "time": 0
     },
     "max_drawdown_at_10pct_allocation": 0.9877,
     "mean_ci95": [
-     -0.10045,
-     -0.05277
+     -0.09811,
+     -0.0526
     ],
-    "mean_net": -0.07428,
-    "n": 1473,
+    "mean_net": -0.07385,
+    "n": 1474,
     "non_overlapping_trades": 477,
     "p01": -0.5838,
     "p05": -0.4603,
-    "payoff_ratio": 1.77,
-    "resampled_outcomes": 82488,
-    "win_rate": 0.2709,
+    "payoff_ratio": 1.771,
+    "resampled_outcomes": 82544,
+    "win_rate": 0.2714,
     "worst": -0.8679
    },
    "train": {
@@ -239,8 +239,8 @@
     },
     "max_drawdown_at_10pct_allocation": 1.0,
     "mean_ci95": [
-     -0.1017,
-     -0.07719
+     -0.1025,
+     -0.07812
     ],
     "mean_net": -0.08656,
     "n": 6296,
@@ -261,8 +261,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9911,
     "mean_ci95": [
-     -0.12967,
-     -0.05849
+     -0.1274,
+     -0.05819
     ],
     "mean_net": -0.0976,
     "n": 1510,
@@ -285,8 +285,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.7659,
     "mean_ci95": [
-     -0.18977,
-     -0.072
+     -0.18437,
+     -0.07227
     ],
     "mean_net": -0.13628,
     "n": 195,
@@ -307,8 +307,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9693,
     "mean_ci95": [
-     -0.11025,
-     -0.05064
+     -0.11194,
+     -0.04967
     ],
     "mean_net": -0.08198,
     "n": 1209,
@@ -329,8 +329,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.5442,
     "mean_ci95": [
-     -0.15802,
-     0.01329
+     -0.15677,
+     0.01504
     ],
     "mean_net": -0.08303,
     "n": 198,
@@ -346,12 +346,12 @@
  },
  "observationCounts": {
   "call_above_sma200": {
-   "holdout": 1181,
+   "holdout": 1182,
    "train": 4486,
    "validation": 1248
   },
   "call_every_session": {
-   "holdout": 1473,
+   "holdout": 1474,
    "train": 6294,
    "validation": 1504
   },
@@ -361,7 +361,7 @@
    "validation": 0
   },
   "put_every_session": {
-   "holdout": 1473,
+   "holdout": 1474,
    "train": 6296,
    "validation": 1510
   },
@@ -380,14 +380,14 @@
   "target": 0.3
  },
  "policyHash": "64ee60e64b548a9bccc642c40eb8ee93885a9e697870a81ed510f536a16a9632",
- "rows": 9291,
- "runKey": "cf74253ec42ab15066c592648663d4725ed7879f0c97f266e17d9a92beb849d0",
- "scenarioCount": 988839,
+ "rows": 9292,
+ "runKey": "0c87a1a53d8f553eccf68bfc0bdda34c0e79e18e3b3eaf034005d2e3137c0207",
+ "scenarioCount": 989021,
  "schemaVersion": "research-run/1",
  "seed": 20261024,
  "sourceHashes": {
-  "SPX": "d6617f96358b6e2fb1926de7325a41656513c81766e608b808a2eb100f3c951a",
-  "VIX": "10a4decca1103ab5028c2d0b66af6b20216db9e274610c871438712c086070d7"
+  "SPX": "e949dc576684b95b24ce0b0da460362475ce7be6ce7abe5a7e138f93b2976f66",
+  "VIX": "acccc015bd21c0e497543fa9c0707a65a08fbc1165463ea63fdb9c9d50cd699e"
  },
  "splits": {
   "holdout": [
@@ -433,17 +433,17 @@
   "results": {
    "call_every_session": {
     "mean_net": -0.6078,
-    "n": 1473,
+    "n": 1474,
     "p05": -0.8136,
     "worst": -0.8761
    },
    "put_every_session": {
-    "mean_net": 2.5993,
-    "n": 1473,
+    "mean_net": 2.5998,
+    "n": 1474,
     "p05": 1.4281,
     "worst": -0.1777
    }
   }
  },
- "uniqueObservationCount": 27067
+ "uniqueObservationCount": 27070
 }
