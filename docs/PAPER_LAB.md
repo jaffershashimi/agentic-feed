@@ -1,5 +1,7 @@
 # Paper lab
 
+> Note 2026-12-01: this describes the early paper lab. The TradingView connector mentioned below was removed on 2026-11-30, and options and research paper accounts now run from the private repository.
+
 `feed_pipeline/paperlab.py` writes `feed/paper-lab.json` (schema `paper-lab/1`) after every publish run. It is a bounded scenario experiment for a $10,000 paper account. It never places orders.
 
 ## Data classes (kept separate)
