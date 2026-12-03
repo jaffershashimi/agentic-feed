@@ -1,6 +1,6 @@
 # Agentic Lab operating state (public, no personal data)
 
-Updated 2026-12-01. This is the one public page that says how the system works today. The private hub is `jaffershashimi/Agentic-Lab`; this public repo holds the market-data feed, a showcase page and legacy pinned tools. Results, account figures and rule texts are kept in the private hub and are not published here.
+Updated 2026-12-03. This is the one public page that says how the system works today. The private hub is `jaffershashimi/Agentic-Lab`; this public repo holds the market-data feed, a showcase page and legacy pinned tools. Results, account figures and rule texts are kept in the private hub and are not published here.
 
 ## Roles
 
@@ -9,7 +9,6 @@ Updated 2026-12-01. This is the one public page that says how the system works t
 | Owner | Decides every rule, limit and policy and places every real order. Live automated trading is paused. |
 | Claude | Orchestrator and daily reviewer. Edits code in the private repo, reviews the day's runs, drafts specs for the owner. No Claude session places, previews, cancels or approves a real order. |
 | GitHub Actions | Runs every automated job from the private repo, on Alpaca paper accounts only. |
-| ChatGPT | Outside reviewer of specs and rebuilds. |
 
 ## Current mode
 
@@ -21,7 +20,7 @@ Updated 2026-12-01. This is the one public page that says how the system works t
 
 ## Weekday schedule (Pacific time)
 
-See the README timeline. In short: screens 4:17, pre-open 5:31, open check 6:37, debate packs 6:43, stock engine 7:02, options and research engines 7:47, risk monitor hourly to 11:47, after-close 1:35 PM, daily review 3:05 PM, run audit 3:23 PM. An hourly fallback routine starts any job GitHub skipped, inside that job's own window.
+See the README timeline. In short: screens 4:17, pre-open 5:31, open check 6:37, debate packs 6:43, stock engine 7:02, options and research engines 7:47, risk monitor hourly to 11:47, after-close 1:35 PM, daily review 3:05 PM (Monday, Wednesday, Friday), run audit 3:23 PM. An hourly fallback routine starts any job GitHub skipped, inside that job's own window.
 
 ## Data sources
 
