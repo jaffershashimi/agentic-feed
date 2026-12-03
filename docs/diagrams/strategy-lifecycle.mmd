@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#F1F5F9","primaryTextColor":"#0F172A","primaryBorderColor":"#64748B","lineColor":"#64748B"}}}%%
+flowchart LR
+  A("Idea<br/>every idea logged"):::base --> B("Frozen spec<br/>written before any run"):::base --> C("Backtest<br/>costs, unseen data"):::base --> D("Paper test<br/>no real orders"):::key
+  D --> E("Review<br/>pre-registered rules"):::base --> F("Owner approval<br/>the owner alone"):::ink --> G("Live<br/>owner places orders"):::ink
+  D -.-> R("Retire at any step<br/>reason recorded"):::warn
+  classDef base fill:#F1F5F9,stroke:#64748B,color:#0F172A;
+  classDef key fill:#2563EB,stroke:#2563EB,color:#FFFFFF;
+  classDef ink fill:#0F172A,stroke:#64748B,color:#FFFFFF;
+  classDef warn fill:#F1F5F9,stroke:#B45309,stroke-width:2.5px,color:#0F172A;

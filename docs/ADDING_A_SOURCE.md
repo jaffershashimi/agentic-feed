@@ -23,7 +23,7 @@ Most commercial market-data APIs (per-ticker quotes, chains) are **consumer-side
 
 ## 3. If it is consumer-side
 
-Add it to the private hub instead: note the API, limits, key location (never the key) and which paper run should use it in `Agentic-Lab/system/07-engineering/DATA_PLAN.md` style notes, and Claude adds it to the run prompts. On the mini PC it becomes an adapter in the private service (see the hub blueprint).
+Add it to the private hub instead: note the API, limits, key location (never the key) and which paper run should use it in the private hub's data plan, and the orchestrator wires it into the private jobs.
 
 ## 4. After it is live
 
