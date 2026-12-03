@@ -1,30 +1,26 @@
 # Agentic Lab operating state (public, no personal data)
 
-Updated 2026-12-03. This is the one public page that says how the system works today. The private hub is `jaffershashimi/Agentic-Lab`; this public repo holds the market-data feed, a showcase page and legacy pinned tools. Results, account figures and rule texts are kept in the private hub and are not published here.
+Updated 2026-12-03. This page says in general terms how the system works today. Results, account figures, rule texts, limits, schedules and strategy details are kept in a private repository and are not published. This public repository holds the market-data feed, this explanation and some legacy pinned tools.
 
 ## Roles
 
 | Who | Role |
 |---|---|
 | Owner | Decides every rule, limit and policy and places every real order. Live automated trading is paused. |
-| Claude | Orchestrator and daily reviewer. Edits code in the private repo, reviews the day's runs, drafts specs for the owner. No Claude session places, previews, cancels or approves a real order. |
-| GitHub Actions | Runs every automated job from the private repo, on Alpaca paper accounts only. |
+| Claude | Orchestrator and reviewer. Edits code in the private repository, reviews the day's runs, drafts specs for the owner. No Claude session places, previews, cancels or approves a real order. |
+| GitHub Actions | Runs every automated job, on broker paper accounts only. |
 
 ## Current mode
 
-- Paper trading only. Three Alpaca paper accounts (stock, options, research), each with its own written limits, ledger and keys. Results are never pooled across accounts or with replay or synthetic data.
+- Paper trading only, on separate paper accounts that each have their own written limits, records and keys. Results are never pooled across accounts or with replay or synthetic data.
 - Every strategy idea gets a frozen spec before any test, fixed data windows (development, judge, final) and a written verdict. Three rejected families in a row stop new families until the owner approves.
-- The platform archives public data (news, macro first-published values, trading halts, official datasets, public posts) in a hash-chained database. Archived commentary is context only and never evidence.
-- A free multi-seat debate panel reviews candidate signals in shadow only: its verdict is recorded and never touches an order.
-- The old Claude paper desk and its hourly routines were retired on 2026-11-30. The TradingView connector was removed the same day.
-
-## Weekday schedule (Pacific time)
-
-See the README timeline. In short: screens 4:17, pre-open 5:31, open check 6:37, debate packs 6:43, stock engine 7:02, options and research engines 7:47, risk monitor hourly to 11:47, after-close 1:35 PM, daily review 3:05 PM (Monday, Wednesday, Friday), run audit 3:23 PM. An hourly fallback routine starts any job GitHub skipped, inside that job's own window.
+- Public data (news, macro values as first published, trading halts, official datasets) is archived in a hash-chained database. Archived commentary is context only and never evidence.
+- A shadow review panel looks at candidate signals. Its verdict is recorded and never touches an order.
+- Jobs run on a weekday schedule around the US market session. Each job checks the New York clock and market calendar in its own code, and a watchdog opens a GitHub Issue for any job that is missing or failed.
 
 ## Data sources
 
-Alpaca first (market data, news, paper trading), then Robinhood through read-only Claude connectors, used together and cross-checked. Code and GitHub Actions use Alpaca, tastytrade and FRED; there is no Robinhood path in code. Other connectors are cross-checks or backup. Every number carries its source and time. Missing data stays missing; nothing is invented.
+Broker market data and news come first, with a second read-only source used to cross-check, and FRED for macro context. Every number carries its source and date. The feed's own source matrix is [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md).
 
 ## Legacy pinned tools (raw URLs at a fixed commit, sha256 verified before use)
 
@@ -52,8 +48,8 @@ Docs: [DESK_CONSUMER](../docs/DESK_CONSUMER.md). The tool docs are kept with the
 
 ## Go-live gate (all required, then the owner decides)
 
-4 clean weeks, 100+ closed paper trades, positive net after fees, profit factor 1.2 or more, drawdown within limits.
+4 clean weeks, 100+ closed paper trades, positive net after fees, profit factor 1.2 or more, drawdown within limits. None is treated as met.
 
 ## Adding data
 
-New APIs: follow [docs/ADDING_A_SOURCE.md](../docs/ADDING_A_SOURCE.md) (public feed vs private desk). The feed's own source matrix is [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md).
+New APIs: follow [docs/ADDING_A_SOURCE.md](../docs/ADDING_A_SOURCE.md) (public feed or private desk). The feed's own source matrix is [docs/DATA_SOURCES.md](../docs/DATA_SOURCES.md).

@@ -1,6 +1,6 @@
 # Data sources and provider verification matrix (P0-3)
 
-Checked October 24, 2026. Update 2026-12-01: the matrix below is the feed's own publishing decisions and is unchanged. Elsewhere the system now prefers Alpaca for code and Actions (market data, news, paper trading), then Robinhood through read-only Claude connectors, and its private archives (news, macro first-published values, trading halts, official datasets, public posts) are never republished here. The TradingView connector was removed on 2026-11-30. This repository is public, so a source qualifies for the feed only when its terms allow publishing what we derive from it.
+Checked October 24, 2026. The matrix below is the feed's own publishing decisions. The wider system also reads other sources for its private archives, and those are never republished here. This repository is public, so a source qualifies for the feed only when its terms allow publishing what we derive from it.
 
 The decisions are:
 - **use**: in the public feed;

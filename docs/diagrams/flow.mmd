@@ -1,0 +1,8 @@
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#F1F5F9","primaryTextColor":"#0F172A","primaryBorderColor":"#64748B","lineColor":"#64748B"}}}%%
+flowchart LR
+  A("Public data<br/>feeds, filings, news"):::base --> B("Frozen rules<br/>written before tests"):::key --> C("Paper accounts<br/>no real orders"):::key --> D("Run records<br/>hash-chained"):::base
+  D --> E("Automated checks<br/>a watchdog flags misses"):::base --> F("Claude review<br/>reads the day"):::base --> G("Owner decides<br/>every rule and limit"):::ink
+  classDef base fill:#F1F5F9,stroke:#64748B,color:#0F172A;
+  classDef key fill:#2563EB,stroke:#2563EB,color:#FFFFFF;
+  classDef ink fill:#0F172A,stroke:#64748B,color:#FFFFFF;
+  classDef warn fill:#F1F5F9,stroke:#B45309,stroke-width:2.5px,color:#0F172A;
