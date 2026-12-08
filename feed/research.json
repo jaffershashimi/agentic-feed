@@ -1,5 +1,5 @@
 {
- "artifactHash": "3acebc70b04ea6738a993ed58c7359d2be1a7564b636e5f3a1dc6a7ff29c1142",
+ "artifactHash": "733cfbd91bb3b67a356236b61ef6560202aa5a6a896d9859edc9935cdfe89a67",
  "attemptedModelCount": 5,
  "attemptedStrategyHashes": [
   "0896efd7c3a01a56da8d0af3896726c1b0395797c700e5d1ed84b5e8961ea7fd",
@@ -9,7 +9,7 @@
   "c571fcbf5fe4dcb7ee199091c1a78b8398ac2b5fd2dd4f70f4bbe1ffa4f27f22"
  ],
  "availableAt": "2026-12-04",
- "codeCommit": "41923bc4074bb32a12a91d12488be1088632ce06",
+ "codeCommit": "98871938d1e84bb1cecd1d9dcbc42e77e6e44be7",
  "codeHash": "40906281f931b08601a696a8e1c18d6bb6c625066d2c6905712115de80cfb0d3",
  "costModel": {
   "fees_pct_of_debit": 0.01,
@@ -38,9 +38,9 @@
    "unresolved_end_of_history": 4
   }
  },
- "createdAt": "2026-12-05T19:27:14+00:00",
+ "createdAt": "2026-12-08T00:40:47+00:00",
  "dataClass": "HISTORICAL_UNDERLYING_MODELED_OPTIONS",
- "datasetHash": "a38187aec0bf4604d486b08447da3da0cde02d6112d838e56619f6448b1486c2",
+ "datasetHash": "e3171c1596ed4fe5694ac3e5d366370e5bf305a3053aee8b01a391e04f74be01",
  "datasetLicenseRef": "Cboe public index history CSVs (SPX, VIX); terms pending P0-3 verification (docs/DATA_SOURCES.md)",
  "experimentId": "desk-structure-historical-v1",
  "firstDate": "1990-01-02",
@@ -381,13 +381,13 @@
  },
  "policyHash": "64ee60e64b548a9bccc642c40eb8ee93885a9e697870a81ed510f536a16a9632",
  "rows": 9296,
- "runKey": "bc17f910a3f7149ef1f5e8dd973ee7bce6b3f1f49383d1fee6276e8c0d08a37e",
+ "runKey": "d75e02834167ea6fcb52532d80e804d01de082739dea0220e8b447ce11f7c23b",
  "scenarioCount": 989605,
  "schemaVersion": "research-run/1",
  "seed": 20261024,
  "sourceHashes": {
-  "SPX": "3d3d75c9b34838c37e9be1cf71ae8c3eeb1af2dd3c3e11f8d1e5c266d53c901d",
-  "VIX": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6"
+  "SPX": "5c6ee9caaf0db3a31381a77871ac58d6f0f732ad2f42ccca888fbf8108dc25fe",
+  "VIX": "871a6ce1dce9d8fafb3f8dac4ad9f4d81eb3a2088add06a8a27ef886941f0bde"
  },
  "splits": {
   "holdout": [
