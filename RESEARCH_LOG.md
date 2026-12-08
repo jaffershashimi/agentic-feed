@@ -2,7 +2,7 @@
 
 Market and model data only. Option prices in the research runner are Black-Scholes values from the VIX close on S&P 500 history, not historical option quotes or any account's fills. Exits are checked at daily closes. Resampled outcomes are not new observations. Nothing here is a forecast, a measured live edge or advice, and no result changes a trading rule by itself.
 
-Records stored: 65; unique research runs: 33; paper-lab records: 64. Latest record session: 2026-12-07.
+Records stored: 66; unique research runs: 33; paper-lab records: 65. Latest record session: 2026-12-08.
 
 ## Latest research run (holdout split)
 
@@ -81,4 +81,4 @@ VIX 23.26, 20-day realized 26.48, VIX/RV20 0.88, VRP -3.22 vol points, VIX perce
 | 2026-12-04 | -6.4% | 28.4% | -7.3% | 43.1% | 18.46 | -13.12 |
 | 2026-12-04 | -6.4% | 28.4% | -7.2% | 43.1% | 21.67 | -6.13 |
 | 2026-12-07 | -6.4% | 28.4% | -7.2% | 43.1% | 21.67 | -6.09 |
-| 2026-12-07 | -6.4% | 28.4% | -7.2% | 43.1% | 23.26 | -3.22 |
+| 2026-12-08 | -6.4% | 28.4% | -7.2% | 43.1% | 23.26 | -3.22 |
