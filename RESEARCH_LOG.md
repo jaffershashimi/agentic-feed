@@ -2,11 +2,11 @@
 
 Market and model data only. Option prices in the research runner are Black-Scholes values from the VIX close on S&P 500 history, not historical option quotes or any account's fills. Exits are checked at daily closes. Resampled outcomes are not new observations. Nothing here is a forecast, a measured live edge or advice, and no result changes a trading rule by itself.
 
-Records stored: 63; unique research runs: 31; paper-lab records: 62. Latest record session: 2026-12-04.
+Records stored: 64; unique research runs: 32; paper-lab records: 63. Latest record session: 2026-12-07.
 
 ## Latest research run (holdout split)
 
-Run key bc17f910a3f7, code 41923bc, data through 2026-12-04. 27081 unique observations, 989605 resampled scenarios.
+Run key d75e02834167, code 9887193, data through 2026-12-04. 27081 unique observations, 989605 resampled scenarios.
 
 | rule | n | win rate | mean net | 95% interval | payoff | p05 | max DD at 10% |
 |---|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Tail stress (TAIL_STRESS_SYNTHETIC: IV x1.6, overnight gap -7.0%): call_every_se
 
 ## Volatility context
 
-VIX 21.67, 20-day realized 27.80, VIX/RV20 0.78, VRP -6.13 vol points, VIX percentile (252d) 84.5, term 3m/1m 1.040, v0 regime neutral (unvalidated).
+VIX 21.67, 20-day realized 27.76, VIX/RV20 0.78, VRP -6.09 vol points, VIX percentile (252d) 84.5, term 3m/1m 1.098, v0 regime neutral (unvalidated).
 
 ## Paper lab ($10,000 paper account, cost scenarios; modeled options)
 
@@ -52,7 +52,6 @@ VIX 21.67, 20-day realized 27.80, VIX/RV20 0.78, VRP -6.13 vol points, VIX perce
 
 | session | call above SMA200 mean | its win rate | put every session mean | breakeven (size 10%) | VIX | VRP |
 |---|---|---|---|---|---|---|
-| 2026-10-27 | -6.0% | 29.0% | -7.6% | 43.1% | 18.39 | 8.47 |
 | 2026-10-28 | -6.0% | 29.0% | -7.6% | 43.1% | 17.52 | 7.40 |
 | 2026-10-29 | -6.0% | 29.0% | -7.6% | 43.1% | 16.91 | 6.81 |
 | 2026-10-30 | -6.1% | 28.9% | -7.5% | 43.1% | 17.20 | 7.04 |
@@ -82,3 +81,4 @@ VIX 21.67, 20-day realized 27.80, VIX/RV20 0.78, VRP -6.13 vol points, VIX perce
 | 2026-12-02 | -6.4% | 28.4% | -7.3% | 43.1% | 18.38 | -13.81 |
 | 2026-12-04 | -6.4% | 28.4% | -7.3% | 43.1% | 18.46 | -13.12 |
 | 2026-12-04 | -6.4% | 28.4% | -7.2% | 43.1% | 21.67 | -6.13 |
+| 2026-12-07 | -6.4% | 28.4% | -7.2% | 43.1% | 21.67 | -6.09 |
