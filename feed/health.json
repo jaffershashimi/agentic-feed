@@ -1,6 +1,6 @@
 {
  "core_ok": true,
- "generated_at": "2026-12-08T22:33:08+00:00",
+ "generated_at": "2026-12-09T01:27:53+00:00",
  "providers": [
   {
    "as_of": "2026-12-07",
@@ -84,7 +84,7 @@
    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
   },
   {
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "error": null,
    "name": "VIX3M",
    "ok": true,
@@ -93,7 +93,7 @@
    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
   },
   {
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "error": null,
    "name": "VIX9D",
    "ok": true,
@@ -102,7 +102,7 @@
    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv"
   },
   {
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "error": null,
    "name": "VVIX",
    "ok": true,
