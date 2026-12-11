@@ -2,7 +2,7 @@
   "schema": "release-context/1",
   "releaseId": 221,
   "status": "AVAILABLE",
-  "receivedAt": "2026-12-11T04:36:27+00:00",
+  "receivedAt": "2026-12-11T07:48:39+00:00",
   "complete": true,
   "pages": 4,
   "records": [
@@ -11,7 +11,7 @@
       "observationDate": "2026-12-04",
       "value": "-0.455",
       "seriesUpdatedAt": "2026-12-09T15:56:11Z",
-      "availableAt": "2026-12-11T04:36:27+00:00",
+      "availableAt": "2026-12-11T07:48:39+00:00",
       "historyHash": "1258741c8f4b76c99bfe529a8084b3bd78cfbf0fc02f3ee919f88719a21b5bf4",
       "changedSincePrevious": false,
       "metadata": {
@@ -29,7 +29,7 @@
       "observationDate": "2026-12-04",
       "value": "-0.422",
       "seriesUpdatedAt": "2026-12-09T15:56:09Z",
-      "availableAt": "2026-12-11T04:36:27+00:00",
+      "availableAt": "2026-12-11T07:48:39+00:00",
       "historyHash": "d0402dbe7d14dfa1c1d32935600b853736febc2277d89a9fac526021e7d24c6d",
       "changedSincePrevious": false,
       "metadata": {
