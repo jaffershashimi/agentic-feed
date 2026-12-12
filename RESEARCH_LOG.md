@@ -2,21 +2,21 @@
 
 Market and model data only. Option prices in the research runner are Black-Scholes values from the VIX close on S&P 500 history, not historical option quotes or any account's fills. Exits are checked at daily closes. Resampled outcomes are not new observations. Nothing here is a forecast, a measured live edge or advice, and no result changes a trading rule by itself.
 
-Records stored: 70; unique research runs: 36; paper-lab records: 69. Latest record session: 2026-12-10.
+Records stored: 71; unique research runs: 37; paper-lab records: 70. Latest record session: 2026-12-11.
 
 ## Latest research run (holdout split)
 
-Run key b70ff6fbb427, code 417b88f, data through 2026-12-10. 27093 unique observations, 989936 resampled scenarios.
+Run key 190c7da612e4, code c639424, data through 2026-12-11. 27095 unique observations, 990048 resampled scenarios.
 
 | rule | n | win rate | mean net | 95% interval | payoff | p05 | max DD at 10% |
 |---|---|---|---|---|---|---|---|
-| call_above_sma200 | 1183 | 28.4% | -6.4% | -10.1% to -3.5% | 1.57 | -34.8% | 69.0% |
-| call_every_session | 1482 | 29.2% | -6.0% | -8.4% to -3.4% | 1.59 | -36.2% | 82.2% |
+| call_above_sma200 | 1183 | 28.4% | -6.4% | -9.7% to -4.0% | 1.57 | -34.8% | 69.0% |
+| call_every_session | 1483 | 29.2% | -6.0% | -8.9% to -3.2% | 1.59 | -36.2% | 82.2% |
 | cash | 0 | n/a | 0.0% | n/a | n/a | n/a | n/a |
-| put_every_session | 1482 | 27.3% | -7.3% | -9.5% to -5.2% | 1.77 | -46.2% | 98.8% |
-| put_vix_above_25 | 201 | 25.4% | -13.6% | -18.1% to -6.8% | 1.43 | -52.3% | 78.2% |
+| put_every_session | 1483 | 27.2% | -7.3% | -9.3% to -4.7% | 1.77 | -46.2% | 98.8% |
+| put_vix_above_25 | 201 | 25.4% | -13.6% | -19.3% to -6.8% | 1.43 | -52.3% | 78.2% |
 
-Tail stress (TAIL_STRESS_SYNTHETIC: IV x1.6, overnight gap -7.0%): call_every_session mean -60.7%, p05 -81.4%; put_every_session mean 259.6%, p05 142.5%.
+Tail stress (TAIL_STRESS_SYNTHETIC: IV x1.6, overnight gap -7.0%): call_every_session mean -60.7%, p05 -81.4%; put_every_session mean 259.5%, p05 142.5%.
 
 ## Rule-level risk simulation
 
@@ -31,28 +31,27 @@ Tail stress (TAIL_STRESS_SYNTHETIC: IV x1.6, overnight gap -7.0%): call_every_se
 
 ## Volatility context
 
-VIX 26.23, 20-day realized 27.76, VIX/RV20 0.94, VRP -1.53 vol points, VIX percentile (252d) 94.0, term 3m/1m 0.985, v0 regime stress (unvalidated).
+VIX 23.25, 20-day realized 27.85, VIX/RV20 0.83, VRP -4.60 vol points, VIX percentile (252d) 85.7, term 3m/1m 1.042, v0 regime neutral (unvalidated).
 
 ## Paper lab ($10,000 paper account, cost scenarios; modeled options)
 
-1000000 synthetic trade draws (bounded at one million). Whole ATM SPY contracts affordable: 0 at 10% size, 0 at 15% size (premium about $2128.1).
+1000000 synthetic trade draws (bounded at one million). Whole ATM SPY contracts affordable: 0 at 10% size, 0 at 15% size (premium about $1891.67).
 
 | rule / scenario | holdout n | win rate | mean net | 95% interval |
 |---|---|---|---|---|
-| call_above_sma200/liquid | 1183 | 32.2% | -2.9% | -6.2% to 0.4% |
-| call_above_sma200/stressed | 1183 | 20.3% | -11.1% | -13.4% to -8.4% |
-| call_above_sma200/typical | 1183 | 31.4% | -3.9% | -6.9% to -0.7% |
-| call_above_sma200/wide | 1183 | 27.6% | -6.6% | -9.8% to -3.0% |
-| call_every_session/liquid | 1482 | 33.1% | -2.3% | -4.6% to 1.3% |
-| call_every_session/stressed | 1482 | 21.3% | -11.1% | -13.3% to -8.6% |
-| call_every_session/typical | 1482 | 31.8% | -3.4% | -6.1% to 0.1% |
-| call_every_session/wide | 1482 | 27.7% | -6.3% | -8.8% to -3.2% |
+| call_above_sma200/liquid | 1183 | 32.2% | -2.9% | -6.2% to 0.8% |
+| call_above_sma200/stressed | 1183 | 20.3% | -11.1% | -13.8% to -8.2% |
+| call_above_sma200/typical | 1183 | 31.4% | -3.9% | -7.2% to 0.2% |
+| call_above_sma200/wide | 1183 | 27.6% | -6.6% | -9.8% to -2.9% |
+| call_every_session/liquid | 1483 | 33.1% | -2.3% | -4.6% to 1.3% |
+| call_every_session/stressed | 1483 | 21.3% | -11.1% | -13.3% to -8.9% |
+| call_every_session/typical | 1483 | 31.8% | -3.4% | -6.0% to 0.1% |
+| call_every_session/wide | 1483 | 27.7% | -6.3% | -8.8% to -3.9% |
 
 ## Trend (one row per unique research run, newest last)
 
 | session | call above SMA200 mean | its win rate | put every session mean | breakeven (size 10%) | VIX | VRP |
 |---|---|---|---|---|---|---|
-| 2026-11-03 | -6.1% | 28.9% | -7.6% | 43.1% | 21.15 | 9.63 |
 | 2026-11-04 | -6.1% | 28.9% | -7.6% | 43.1% | 20.83 | 9.46 |
 | 2026-11-05 | -6.1% | 28.8% | -7.5% | 43.1% | 16.61 | 3.69 |
 | 2026-11-06 | -6.1% | 28.8% | -7.6% | 43.1% | 28.18 | 7.96 |
@@ -82,3 +81,4 @@ VIX 26.23, 20-day realized 27.76, VIX/RV20 0.94, VRP -1.53 vol points, VIX perce
 | 2026-12-09 | -6.4% | 28.4% | -7.3% | 43.1% | 21.83 | -4.76 |
 | 2026-12-09 | -6.4% | 28.4% | -7.3% | 43.1% | 20.73 | -5.29 |
 | 2026-12-10 | -6.4% | 28.4% | -7.3% | 43.1% | 26.23 | -1.53 |
+| 2026-12-11 | -6.4% | 28.4% | -7.3% | 43.1% | 23.25 | -4.60 |
