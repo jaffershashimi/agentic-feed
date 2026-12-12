@@ -1,5 +1,5 @@
 # Agentic feed for session 2026-12-11
-Generated 2026-12-12T04:25:56+00:00. Core data healthy: True. Stale: none. Failed: none.
+Generated 2026-12-12T07:51:43+00:00. Core data healthy: True. Stale: none. Failed: none.
 
 - Regime (v0, unvalidated): **neutral** (mixed inputs)
 - VIX 23.25, VIX9D 23.29, VIX3M 24.22, VVIX 106.25, SKEW 140.92
