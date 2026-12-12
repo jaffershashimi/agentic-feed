@@ -1,5 +1,5 @@
 {
- "artifactHash": "701a32cfa98df506ea806d8a12190fc241994c63d4988bb9067009fbfcce6aa1",
+ "artifactHash": "5c866efb9da877ee3892935b1798e970d05525a7d82207855ce83e06e0e67025",
  "attemptedModelCount": 5,
  "attemptedStrategyHashes": [
   "0896efd7c3a01a56da8d0af3896726c1b0395797c700e5d1ed84b5e8961ea7fd",
@@ -8,8 +8,8 @@
   "7536a8ade191fd0a90b5c816b96ac15dcae548bfe3d2a770631e0bada13b17a9",
   "c571fcbf5fe4dcb7ee199091c1a78b8398ac2b5fd2dd4f70f4bbe1ffa4f27f22"
  ],
- "availableAt": "2026-12-10",
- "codeCommit": "417b88f44ba3816b9dbb2ac3258c6b1005436192",
+ "availableAt": "2026-12-11",
+ "codeCommit": "c6394246e60af3fabb3fde8a95c9be6c6edf4116",
  "codeHash": "40906281f931b08601a696a8e1c18d6bb6c625066d2c6905712115de80cfb0d3",
  "costModel": {
   "fees_pct_of_debit": 0.01,
@@ -38,9 +38,9 @@
    "unresolved_end_of_history": 1
   }
  },
- "createdAt": "2026-12-11T04:36:28+00:00",
+ "createdAt": "2026-12-12T04:26:02+00:00",
  "dataClass": "HISTORICAL_UNDERLYING_MODELED_OPTIONS",
- "datasetHash": "1bc225fdb7def650277073743a6b3b9ce9969d69dbc4789036a7c92977ec1633",
+ "datasetHash": "97691f616d523afaa8b88f92708f55c216696d4bab0493c3b768aec1f6e0c381",
  "datasetLicenseRef": "Cboe public index history CSVs (SPX, VIX); terms pending P0-3 verification (docs/DATA_SOURCES.md)",
  "experimentId": "desk-structure-historical-v1",
  "firstDate": "1990-01-02",
@@ -64,8 +64,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.6903,
     "mean_ci95": [
-     -0.1005,
-     -0.03477
+     -0.09664,
+     -0.04012
     ],
     "mean_net": -0.0644,
     "n": 1183,
@@ -86,8 +86,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9952,
     "mean_ci95": [
-     -0.06728,
-     -0.02985
+     -0.06697,
+     -0.02914
     ],
     "mean_net": -0.04651,
     "n": 4486,
@@ -108,8 +108,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.6447,
     "mean_ci95": [
-     -0.05868,
-     0.00297
+     -0.0628,
+     0.01149
     ],
     "mean_net": -0.03036,
     "n": 1248,
@@ -126,23 +126,23 @@
    "holdout": {
     "ci_excludes_zero": true,
     "exits": {
-     "stop": 1022,
+     "stop": 1023,
      "target": 392,
      "time": 68
     },
     "max_drawdown_at_10pct_allocation": 0.8216,
     "mean_ci95": [
-     -0.08426,
-     -0.03425
+     -0.08866,
+     -0.03219
     ],
-    "mean_net": -0.05982,
-    "n": 1482,
+    "mean_net": -0.05995,
+    "n": 1483,
     "non_overlapping_trades": 337,
     "p01": -0.4418,
     "p05": -0.3624,
     "payoff_ratio": 1.591,
-    "resampled_outcomes": 82992,
-    "win_rate": 0.2922,
+    "resampled_outcomes": 83048,
+    "win_rate": 0.292,
     "worst": -0.5491
    },
    "train": {
@@ -211,23 +211,23 @@
    "holdout": {
     "ci_excludes_zero": true,
     "exits": {
-     "stop": 1078,
+     "stop": 1079,
      "target": 404,
      "time": 0
     },
     "max_drawdown_at_10pct_allocation": 0.9878,
     "mean_ci95": [
-     -0.09503,
-     -0.05225
+     -0.09304,
+     -0.04742
     ],
-    "mean_net": -0.07309,
-    "n": 1482,
+    "mean_net": -0.07321,
+    "n": 1483,
     "non_overlapping_trades": 480,
     "p01": -0.5858,
     "p05": -0.4615,
-    "payoff_ratio": 1.769,
-    "resampled_outcomes": 82992,
-    "win_rate": 0.2726,
+    "payoff_ratio": 1.77,
+    "resampled_outcomes": 83048,
+    "win_rate": 0.2724,
     "worst": -0.8679
    },
    "train": {
@@ -239,8 +239,8 @@
     },
     "max_drawdown_at_10pct_allocation": 1.0,
     "mean_ci95": [
-     -0.10903,
-     -0.07616
+     -0.10582,
+     -0.0759
     ],
     "mean_net": -0.08656,
     "n": 6296,
@@ -261,7 +261,7 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9911,
     "mean_ci95": [
-     -0.12225,
+     -0.1257,
      -0.06537
     ],
     "mean_net": -0.0976,
@@ -285,8 +285,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.7823,
     "mean_ci95": [
-     -0.18102,
-     -0.06844
+     -0.19277,
+     -0.06834
     ],
     "mean_net": -0.13558,
     "n": 201,
@@ -307,8 +307,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.9693,
     "mean_ci95": [
-     -0.10759,
-     -0.05109
+     -0.10497,
+     -0.05281
     ],
     "mean_net": -0.08198,
     "n": 1209,
@@ -329,8 +329,8 @@
     },
     "max_drawdown_at_10pct_allocation": 0.5442,
     "mean_ci95": [
-     -0.16695,
-     0.00562
+     -0.16174,
+     0.01593
     ],
     "mean_net": -0.08303,
     "n": 198,
@@ -351,7 +351,7 @@
    "validation": 1248
   },
   "call_every_session": {
-   "holdout": 1482,
+   "holdout": 1483,
    "train": 6294,
    "validation": 1504
   },
@@ -361,7 +361,7 @@
    "validation": 0
   },
   "put_every_session": {
-   "holdout": 1482,
+   "holdout": 1483,
    "train": 6296,
    "validation": 1510
   },
@@ -380,14 +380,14 @@
   "target": 0.3
  },
  "policyHash": "64ee60e64b548a9bccc642c40eb8ee93885a9e697870a81ed510f536a16a9632",
- "rows": 9300,
- "runKey": "b70ff6fbb427d2d197682e48c69e621667fc7c8e2e2fc4b8162bd5daa60e056c",
- "scenarioCount": 989936,
+ "rows": 9301,
+ "runKey": "190c7da612e413f38805b08237e9087372b7eb7da707a15c80198cbf00a38ddb",
+ "scenarioCount": 990048,
  "schemaVersion": "research-run/1",
  "seed": 20261024,
  "sourceHashes": {
-  "SPX": "adccf9f515f0ececb1900a9d5c95f84106c61b4516d22624852d21a1be9d21a9",
-  "VIX": "4977772f0f4cda6253a1416e141db2cf679bb1c95faab7380b433a28cb0eba9b"
+  "SPX": "c94f0f6930fdd84cc0d2de41231536186fd600753d8e70eb27422fcf74deba47",
+  "VIX": "78d57dbee431ece410b33312b85854152107f072e2ccf743a3a12abe3112eb06"
  },
  "splits": {
   "holdout": [
@@ -432,18 +432,18 @@
   "overnight_gap": -0.07,
   "results": {
    "call_every_session": {
-    "mean_net": -0.6067,
-    "n": 1482,
+    "mean_net": -0.6066,
+    "n": 1483,
     "p05": -0.8136,
     "worst": -0.8761
    },
    "put_every_session": {
-    "mean_net": 2.5959,
-    "n": 1482,
+    "mean_net": 2.5953,
+    "n": 1483,
     "p05": 1.4248,
     "worst": -0.1777
    }
   }
  },
- "uniqueObservationCount": 27093
+ "uniqueObservationCount": 27095
 }
